@@ -1,6 +1,6 @@
 # Penales en la Villa Pepe
 
-Tanda de penales en 3D para el celular. Jugala en https://suarezjosegh-commits.github.io/penales-villa-pepe/
+Tanda de penales en 3D para el celular. Jugala en https://penales-villa-pepe.vercel.app/
 
 - Sin cuentas y sin anuncios. En Vercel se cuentan las visitas de forma anónima. Los goles y copas se guardan solo en el celular de cada uno.
 - En línea, los dos celulares se conectan directo (WebRTC). El servidor público de PeerJS solo los presenta. En una conexión directa, cada uno puede ver la dirección IP del otro.
