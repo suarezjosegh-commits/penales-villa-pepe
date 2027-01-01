@@ -7,7 +7,7 @@ window.Goleadores = ({ $, show, shirt, datos, equipos }) => {
   const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';'), n = v => Math.max(0, Math.floor(+v) || 0);
   const pedir = async d => {
     try {
-      const r = await fetch('api/goles', d ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) } : {});
+      const r = await fetch('/api/goles', d ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) } : {});
       const j = await r.json(); return r.ok ? j : { error: j.error || 'falla' };
     } catch { return { error: 'red' }; }
   };

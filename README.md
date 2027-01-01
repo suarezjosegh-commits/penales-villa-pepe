@@ -1,6 +1,10 @@
-# Penales en la Villa Pepe
+# Juegos de la Villa Pepe
 
-Tanda de penales en 3D para el celular. Jugala en https://penales-villa-pepe.vercel.app/
+Portada: https://penales-villa-pepe.vercel.app/. Lleva a los dos juegos: Penales (`penales/`) y [La Difícil](la-dificil/README.md).
+
+## Penales en la Villa Pepe
+
+Tanda de penales en 3D para el celular. Jugala en https://penales-villa-pepe.vercel.app/penales/
 
 - Sin cuentas y sin anuncios. En Vercel se cuentan las visitas de forma anónima. Los goles y copas se guardan en el celular de cada uno.
 - La tabla de goleadores es opcional (`api/goles.js`, con una base Upstash Redis conectada en Vercel). Guarda el apodo, el equipo, los goles, las atajadas y las copas, y cada uno puede borrar lo suyo.

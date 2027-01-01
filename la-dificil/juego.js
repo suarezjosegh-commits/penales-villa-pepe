@@ -37,7 +37,7 @@ const quien = () => `<label class="campo"><span>Tu apodo</span><input id="nom" m
 function inicio() {
   salir(); clave = 'inicio'; fondo('inicio');
   app.innerHTML = `<section class="ini"><h1>La difícil</h1><p class="baj">¿Cuánto sabés de Argentina?</p><div class="abanico">${ABANICO.map(([i, x, r], n) => `<div style="--x:${x};--r:${r}deg;--n:${n}">${figurita(i, n === 5 ? 'holo' : '')}</div>`).join('')}</div>
-  <div class="panel">${quien()}<button class="go" data-a="crear">Jugar con amigos</button><div class="dos"><button data-a="codigo">Tengo un código</button><button data-a="solo">Jugar solo</button></div><div class="pie"><button data-a="reglas">Cómo se juega</button><button data-a="mudo">${yo.mudo ? 'Activar sonido' : 'Silenciar'}</button></div></div></section>`;
+  <div class="panel">${quien()}<button class="go" data-a="crear">Jugar con amigos</button><div class="dos"><button data-a="codigo">Tengo un código</button><button data-a="solo">Jugar solo</button></div><div class="pie"><button data-a="reglas">Cómo se juega</button><button data-a="mudo">${yo.mudo ? 'Activar sonido' : 'Silenciar'}</button><a href="../">Otros juegos</a></div></div></section>`;
 }
 const hoja = (h, x = '') => { capa.innerHTML = `<div class="hoja ${x}" role="dialog" aria-modal="true">${h}</div>`; capa.className = 'on'; capa.removeAttribute('aria-hidden'); };
 const cerrar = () => { capa.className = ''; capa.innerHTML = ''; capa.setAttribute('aria-hidden', 'true'); };
