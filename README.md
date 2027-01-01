@@ -2,7 +2,8 @@
 
 Tanda de penales en 3D para el celular. Jugala en https://penales-villa-pepe.vercel.app/
 
-- Sin cuentas y sin anuncios. En Vercel se cuentan las visitas de forma anónima. Los goles y copas se guardan solo en el celular de cada uno.
+- Sin cuentas y sin anuncios. En Vercel se cuentan las visitas de forma anónima. Los goles y copas se guardan en el celular de cada uno.
+- La tabla de goleadores es opcional (`api/goles.js`, con una base Upstash Redis conectada en Vercel). Guarda el apodo, el equipo, los goles, las atajadas y las copas, y cada uno puede borrar lo suyo.
 - En línea, los dos celulares se conectan directo (WebRTC). El servidor público de PeerJS solo los presenta. En una conexión directa, cada uno puede ver la dirección IP del otro.
 - Los jugadores, apodos y camisetas son inventados. No hay relación con selecciones, federaciones ni personas reales.
 - El grito del relator es una voz sintética hecha para el juego, no una grabación.
