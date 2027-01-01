@@ -1,7 +1,9 @@
 # Penales en la Villa Pepe
 
-Tanda de penales en 3D para el celular. Se juega en https://suarezjosegh-commits.github.io/penales-villa-pepe/
+Tanda de penales en 3D para el celular. Jugala en https://suarezjosegh-commits.github.io/penales-villa-pepe/
 
-- `index.html`: el juego.
-- `conexion.js`: la conexión directa entre los dos celulares.
-- `three.min.js` (Three.js 0.160.0) y `peerjs.min.js` (PeerJS 1.5.4): bibliotecas con licencia MIT.
+- Sin cuentas, sin anuncios y sin rastreo. Los goles y copas se guardan solo en el celular de cada uno.
+- En línea, los dos celulares se conectan directo (WebRTC). El servidor público de PeerJS solo los presenta. En una conexión directa, cada uno puede ver la dirección IP del otro.
+- Los jugadores, apodos y camisetas son inventados. No hay relación con selecciones, federaciones ni personas reales.
+
+Hecho con [three.js](https://threejs.org) (MIT), [PeerJS](https://peerjs.com) (MIT), la base anatómica de [MakeHuman](https://github.com/makehumancommunity/makehuman) (CC0) y la letra Sofia Sans (OFL).
