@@ -4,6 +4,7 @@
   "buildCommand": null,
   "installCommand": null,
   "outputDirectory": ".",
+  "redirects": [{ "source": "/la-dificil", "destination": "/la-dificil/", "permanent": false }],
   "headers": [
     {
       "source": "/(.*)",
