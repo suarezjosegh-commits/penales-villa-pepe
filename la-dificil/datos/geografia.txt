@@ -1,0 +1,117 @@
+¿Cuántas provincias tiene Argentina?|23|24|22|25|A las 23 provincias se suma la Ciudad Autónoma de Buenos Aires.
+¿Cuál es la montaña más alta de Argentina?|Aconcagua|Lanín|Fitz Roy|Ojos del Salado|Con 6.961 metros, es la más alta de América.
+¿En qué provincia está el Aconcagua?|Mendoza|San Juan|Neuquén|La Rioja
+¿Cuál es la provincia más grande de Argentina, sin contar la Antártida?|Buenos Aires|Santa Cruz|Chubut|Córdoba
+¿Cuál es la provincia más chica en superficie?|Tucumán|Misiones|Jujuy|Entre Ríos|Le dicen "el Jardín de la República".
+¿Cuál es la provincia más poblada?|Buenos Aires|Córdoba|Santa Fe|Mendoza
+¿Cuál es la segunda provincia más grande del país?|Santa Cruz|Chubut|Río Negro|Salta
+¿Con cuántos países limita Argentina?|5|4|6|3|Chile, Bolivia, Paraguay, Brasil y Uruguay.
+¿Con qué país tiene Argentina su frontera más larga?|Chile|Brasil|Paraguay|Bolivia
+¿Con cuál de estos países NO limita Argentina?|Perú|Bolivia|Uruguay|Paraguay
+¿En qué provincia están las Cataratas del Iguazú?|Misiones|Corrientes|Formosa|Chaco
+¿Cómo se llama el salto más grande de las Cataratas del Iguazú?|Garganta del Diablo|Salto San Martín|Dos Hermanas|Salto Bossetti
+¿En qué provincia está el glaciar Perito Moreno?|Santa Cruz|Chubut|Tierra del Fuego|Neuquén
+¿En qué lago está el glaciar Perito Moreno?|Lago Argentino|Nahuel Huapi|Lago Viedma|Lago Fagnano
+¿Qué ciudad está más cerca del glaciar Perito Moreno?|El Calafate|Ushuaia|Bariloche|Esquel
+¿Qué pueblo es la capital nacional del trekking?|El Chaltén|El Bolsón|Villa La Angostura|San Martín de los Andes
+¿Al pie de qué cerro está El Chaltén?|Fitz Roy|Tronador|Catedral|Lanín
+¿Qué ciudad es conocida como "la del fin del mundo"?|Ushuaia|Río Grande|Río Gallegos|Puerto Deseado
+¿Qué canal baña la costa de Ushuaia?|Beagle|Magallanes|Le Maire|Drake
+¿A orillas de qué lago está Bariloche?|Nahuel Huapi|Lácar|Lago Argentino|Traful
+¿A orillas de qué lago está San Martín de los Andes?|Lácar|Nahuel Huapi|Huechulafquen|Aluminé
+¿En qué provincia está Bariloche?|Río Negro|Neuquén|Chubut|Santa Cruz
+¿En qué provincia está Villa La Angostura?|Neuquén|Río Negro|Chubut|Mendoza
+¿En qué provincia está el volcán Lanín?|Neuquén|Mendoza|Río Negro|San Juan
+¿En qué cerro está el centro de esquí más famoso de Bariloche?|Catedral|Otto|López|Campanario
+¿En qué provincia está el centro de esquí Las Leñas?|Mendoza|Neuquén|San Juan|Río Negro
+¿En qué provincia está la Quebrada de Humahuaca?|Jujuy|Salta|Catamarca|Tucumán
+¿En qué pueblo está el Cerro de los Siete Colores?|Purmamarca|Tilcara|Humahuaca|Iruya
+¿En qué pueblo de Jujuy hay un famoso pucará?|Tilcara|Purmamarca|La Quiaca|Abra Pampa
+¿Qué ciudad jujeña está en la frontera con Bolivia?|La Quiaca|Tilcara|Libertador General San Martín|Palpalá
+¿Qué dos provincias comparten las Salinas Grandes del norte?|Salta y Jujuy|Catamarca y La Rioja|Tucumán y Salta|San Juan y Mendoza
+¿Qué tren turístico cruza el viaducto La Polvorilla?|Tren a las Nubes|La Trochita|Tren del Fin del Mundo|Tren Patagónico|Pasa a más de 4.200 metros de altura.
+¿En qué provincia está Cafayate?|Salta|Tucumán|Catamarca|Jujuy
+¿Por qué uva es famosa Cafayate?|Torrontés|Malbec|Bonarda|Cabernet franc
+¿En qué provincia está el Parque Talampaya?|La Rioja|San Juan|Catamarca|San Luis
+¿En qué provincia está el Valle de la Luna (Ischigualasto)?|San Juan|La Rioja|Mendoza|San Luis
+¿En qué provincia está la Península Valdés?|Chubut|Río Negro|Santa Cruz|Buenos Aires
+¿Qué animal se va a ver a Puerto Pirámides?|Ballena franca austral|Ballena azul|Delfín rosado|Manatí
+¿Qué colonia de aves hay en Punta Tombo?|Pingüinos de Magallanes|Flamencos|Cormoranes imperiales|Albatros
+¿Qué río separa Buenos Aires de Uruguay?|Río de la Plata|Paraná|Salado|Paraguay
+¿Qué dos ríos forman el Río de la Plata?|Paraná y Uruguay|Paraná y Salado|Uruguay y Paraguay|Pilcomayo y Bermejo
+¿Qué río pasa por la ciudad de Rosario?|Paraná|Uruguay|Salado|Carcarañá
+¿Qué río pasa por la ciudad de Córdoba?|Suquía|Salado|Dulce|Paraná
+¿Qué río pasa por Santiago del Estero capital?|Dulce|Salado|Bermejo|Juramento
+¿Qué río desemboca cerca de Viedma?|Río Negro|Río Colorado|Río Chubut|Río Limay
+¿Qué dos ríos forman el río Negro?|Limay y Neuquén|Colorado y Chubut|Limay y Colorado|Neuquén y Aluminé
+¿Qué provincia es una "mesopotamia" entre el Paraná y el Uruguay, junto a Corrientes y Misiones?|Entre Ríos|Santa Fe|Chaco|Formosa
+¿Qué túnel une Santa Fe con Paraná?|Túnel subfluvial|Túnel Cristo Redentor|Túnel internacional Las Leñas|Túnel Zárate
+¿Qué ciudades une el puente General Belgrano?|Corrientes y Resistencia|Posadas y Encarnación|Rosario y Victoria|Zárate y Campana
+¿Con qué ciudad paraguaya se une Posadas por un puente?|Encarnación|Asunción|Ciudad del Este|Pilar
+¿Qué ciudad une el puente que sale de Rosario?|Victoria|Paraná|Gualeguay|Santa Fe
+¿Cuál es la ruta nacional más larga del país?|Ruta 40|Ruta 3|Ruta 9|Ruta 7|Va de Santa Cruz a Jujuy, con más de 5.000 km.
+¿Qué ruta nacional une Buenos Aires con Ushuaia?|Ruta 3|Ruta 40|Ruta 2|Ruta 5
+¿Qué ruta se usa para ir de Buenos Aires a Mar del Plata?|Ruta 2|Ruta 3|Ruta 7|Ruta 11 de Santa Fe
+¿Qué ciudad es "La Feliz"?|Mar del Plata|Pinamar|Villa Carlos Paz|Necochea
+¿Qué ciudad es "La Docta"?|Córdoba|La Plata|Rosario|Mendoza|Por su universidad, fundada en 1613.
+¿Qué ciudad es "La Linda"?|Salta|Tucumán|Jujuy|Corrientes
+¿Qué ciudad es "la ciudad de las diagonales"?|La Plata|Rosario|Mendoza|Bahía Blanca
+¿Qué ciudad es "Cuna de la Bandera"?|Rosario|Santa Fe|Tucumán|Paraná
+¿A qué ciudad le dicen "Madre de Ciudades"?|Santiago del Estero|Córdoba|Salta|San Miguel de Tucumán|Fundada en 1553, es la más antigua del país que sigue en pie.
+¿A qué provincia le dicen "la tierra colorada"?|Misiones|La Rioja|Jujuy|San Juan
+¿De qué provincia es capital Rawson?|Chubut|Santa Cruz|Río Negro|La Pampa
+¿De qué provincia es capital Viedma?|Río Negro|Chubut|Neuquén|La Pampa
+¿Cuál es la ciudad más poblada de Chubut?|Comodoro Rivadavia|Trelew|Rawson|Puerto Madryn
+¿Cuál es la ciudad más poblada de la provincia de Santa Fe?|Rosario|Santa Fe|Rafaela|Venado Tuerto
+¿Qué ciudad es capital de Misiones?|Posadas|Oberá|Eldorado|Puerto Iguazú
+¿Qué idioma trajeron los colonos de Gaiman y Trevelin?|Galés|Alemán|Danés|Ruso
+¿Qué fiesta se hace todos los años en Villa General Belgrano?|Fiesta de la Cerveza|Fiesta de la Vendimia|Fiesta del Poncho|Fiesta del Chamamé
+¿En qué provincia se hace la Fiesta Nacional de la Vendimia?|Mendoza|San Juan|La Rioja|Salta
+¿En qué ciudad se hace el festival folklórico más famoso, en enero?|Cosquín|Jesús María|Villa María|Baradero
+¿En qué ciudad se hace el Festival de Doma y Folklore?|Jesús María|Cosquín|Río Cuarto|Cruz del Eje
+¿Qué ciudad tiene el carnaval con comparsas como Marí Marí?|Gualeguaychú|Corrientes|Concordia|Posadas
+¿Qué desierto de altura queda en el noroeste argentino?|La Puna|El Monte|La Payunia|El Chaco
+¿Cómo se llama el viento cálido y seco que baja de los Andes en Cuyo?|Zonda|Pampero|Sudestada|Minuano
+¿Qué viento trae inundaciones a la costa del Río de la Plata?|Sudestada|Zonda|Pampero|Norte
+¿Qué cordón de sierras está en Tandil?|Tandilia|Ventania|Sierras Chicas|Comechingones
+¿En qué partido bonaerense está Sierra de la Ventana?|Tornquist|Tandil|Balcarce|Azul
+¿Qué cerro de Córdoba es el más alto de la provincia?|Champaquí|Uritorco|Los Gigantes|Pan de Azúcar
+¿Qué cerro de Capilla del Monte es famoso por los ovnis?|Uritorco|Champaquí|Colchiquí|La Banderita
+¿En qué provincia está Merlo, famosa por su microclima?|San Luis|Córdoba|La Rioja|San Juan
+¿En qué provincia está la reserva La Payunia, llena de volcanes?|Mendoza|San Juan|Neuquén|Catamarca
+¿En qué provincia está Villa Pehuenia?|Neuquén|Río Negro|Chubut|Mendoza
+¿En qué provincia está el Parque Nacional Los Alerces?|Chubut|Río Negro|Neuquén|Santa Cruz
+¿En qué provincia está el Parque Nacional El Palmar?|Entre Ríos|Corrientes|Misiones|Santa Fe
+¿En qué provincia está la Cueva de las Manos?|Santa Cruz|Chubut|Neuquén|Río Negro
+¿En qué isla está Ushuaia?|Isla Grande de Tierra del Fuego|Isla de los Estados|Isla Navarino|Isla Soledad
+¿Cuáles son las dos islas principales de las Malvinas?|Gran Malvina y Soledad|Soledad y Trinidad|Gran Malvina y Borbón|San Pedro y Soledad
+¿Cuál es la capital de las Islas Malvinas según el nombre argentino?|Puerto Argentino|Puerto Darwin|Puerto San Carlos|Puerto Soledad
+¿En qué provincia quedan las Termas de Río Hondo?|Santiago del Estero|Tucumán|Catamarca|Salta
+¿Qué provincia tiene la ciudad de Tafí del Valle?|Tucumán|Salta|Catamarca|Jujuy
+¿En qué provincia está Chilecito?|La Rioja|San Juan|Catamarca|Mendoza
+¿En qué provincia está General Pico?|La Pampa|San Luis|Buenos Aires|Córdoba
+¿Qué provincia NO tiene salida al mar?|La Pampa|Río Negro|Chubut|Santa Cruz
+¿Qué lago comparten Argentina y Chile en Santa Cruz?|Lago Buenos Aires|Nahuel Huapi|Lago Cardiel|Lago Argentino
+¿Cuál es el punto más bajo de Argentina y de América?|Laguna del Carbón|Salinas del Gualicho|Mar Chiquita|Laguna Blanca|Está a 105 metros bajo el nivel del mar, en Santa Cruz.
+¿Qué laguna salada enorme está en Córdoba?|Mar Chiquita|Laguna de los Padres|Laguna Brava|Laguna Setúbal
+¿Qué avenida porteña es famosa por ser anchísima y tener el Obelisco?|9 de Julio|Corrientes|Libertador|Rivadavia
+¿En qué barrio porteño está Caminito?|La Boca|San Telmo|Barracas|Palermo
+¿En qué barrio porteño está la Casa Rosada?|Monserrat|Retiro|Puerto Madero|Recoleta
+¿En qué barrio porteño está la feria de la Plaza Dorrego?|San Telmo|La Boca|Mataderos|Palermo
+¿Qué barrio porteño tiene calles con nombre de mujeres?|Puerto Madero|Palermo|Belgrano|Recoleta
+¿Cuántos barrios tiene la Ciudad de Buenos Aires?|48|45|52|36
+¿En cuántas comunas se divide la Ciudad de Buenos Aires?|15|12|24|48
+¿Qué avenida separa a la Ciudad del conurbano?|General Paz|9 de Julio|San Martín|Juan B. Justo
+¿Qué río forma el Delta donde está Tigre?|Paraná|Uruguay|Reconquista|Matanza
+¿Cuántos partidos tiene la provincia de Buenos Aires?|135|120|150|99
+¿En qué provincia está Apóstoles, capital nacional de la yerba mate?|Misiones|Corrientes|Entre Ríos|Chaco
+¿En qué provincia está Vaca Muerta, la gran reserva de petróleo y gas?|Neuquén|Salta|La Pampa|San Juan
+¿En qué provincia está la represa El Chocón?|Neuquén|Mendoza|Chubut|San Juan
+¿Con qué país comparte Argentina la represa de Yacyretá?|Paraguay|Brasil|Uruguay|Bolivia
+¿Con qué país comparte Argentina la represa de Salto Grande?|Uruguay|Brasil|Paraguay|Chile
+¿Cómo se llama el paso que une Mendoza con Chile por el túnel?|Cristo Redentor|Paso de Jama|Cardenal Samoré|Agua Negra
+¿Qué paso une Jujuy con Chile?|Paso de Jama|Cristo Redentor|Cardenal Samoré|Pino Hachado
+¿Dónde está el monumento natural Bosques Petrificados de Jaramillo?|Santa Cruz|Chubut|Neuquén|La Rioja
+¿Qué base argentina funciona en la Antártida desde 1904?|Orcadas|Marambio|Esperanza|San Martín
+¿En qué base antártica argentina nació la primera persona del continente?|Esperanza|Marambio|Orcadas|Belgrano II|Emilio Marcos Palma nació ahí en 1978.
+¿En qué provincia están los Esteros del Iberá?|Corrientes|Misiones|Chaco|Formosa
